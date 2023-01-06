@@ -24,5 +24,4 @@ Transparency is our number one priority.We respect everyone's decisions and we w
 
 5.Please check out the privacy policy of the apps/APIs we used to create our application "Advanced Device Info" : 
 
-  - Google AdMob (For our app monetization with ads)
-  - [Google AdMob (Current Page)](https://support.google.com/admob/answer/6128543?hl=en)
+  - [Google AdMob](https://support.google.com/admob/answer/6128543?hl=en)
