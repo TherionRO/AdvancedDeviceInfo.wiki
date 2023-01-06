@@ -61,7 +61,10 @@ robertgheuca105@gmail.com
 Phone Number :
 
 +40 755 067 603
-### Other ways to contact me : 
+
+(Phone number also available on Signal,Telegram and WhatsApp!)
+
+### Other ways to contact me
 
 YouTube : 
 
