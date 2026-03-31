@@ -48,40 +48,4 @@ Advanced Device Info is created by TherionRO,the app is TherionRO's property.By 
 
 Thank you for reading the privacy policy and the terms of use.I hope that you like my apps as much as I do making them! Please,contact me for any important questions or bug reports:
 
-# How to contact the creator of Advanced Device Info?
-
-You can use the following contact methods,please use the email provided below for any issues or bugs you found in my apps,or any suggestions!
-
-Contact me using those services :
-
-Email :
-
-robertgheuca105@gmail.com
-
-Phone Number :
-
-+40 755 067 603
-
-(Phone number also available on Signal,Telegram and WhatsApp!)
-
-### Other ways to contact me
-
-YouTube : 
-
-TherionRO
-
-Discord : 
-
-TherionRO#0001
-
-Facebook : 
-
-@therionrocom
-
-Instagram : 
-
-@therionro
-
-I strongly recommend you to send me an email regarding my apps,maybe attach a screenshot with your issue so I can fix it in the next update.Thank you!
-
 Thank you for reading the privacy policy and terms of use!I hope you like my apps as much as I do making them! Have a good day :)
